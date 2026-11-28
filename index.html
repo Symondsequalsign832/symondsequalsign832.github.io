@@ -1,71 +1,124 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Noctiloom Studio</title>
-<meta name="description" content="Les jeux indépendants de Noctiloom Studio : jouables gratuitement dans le navigateur, installables en un clic, sans compte.">
-<meta name="theme-color" content="#070914">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261128l">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>inquiry-tutor - Learn Any New Field By Asking</title>
+<meta name="description" content="inquiry-tutor is an AI skill that teaches you a new field by asking questions instead of lecturing. A friendly Socratic tutor for beginners, students, and curious learners on Windows.">
+<meta name="keywords" content="agent-skills, ai, claude-code, codex, education, learning, prompt-engineering, socratic, socratic-learning, socratic-method, socratic-tutor, inquiry tutor, learn by asking, AI tutor">
+<meta name="author" content="inquiry-tutor">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Symondsequalsign832/inquiry-tutor">
+<meta property="og:type" content="website">
+<meta property="og:title" content="inquiry-tutor - Learn Any New Field By Asking">
+<meta property="og:description" content="An AI skill that teaches you a new field by asking — not by telling. Download inquiry-tutor and start learning through guided questions.">
+<meta property="og:url" content="https://github.com/Symondsequalsign832/inquiry-tutor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="inquiry-tutor - Learn Any New Field By Asking">
+<meta name="twitter:description" content="An AI skill that teaches you a new field by asking — not by telling. A Socratic learning companion for Windows users.">
 </head>
-<body>
-<a class="skip" href="#contenu">Aller au contenu</a>
+<body style="margin:0; padding:0; background:#f4f6f9; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#22262b; line-height:1.7; font-size:17px;">
 
-<div class="shell">
-  <!-- Barre latérale sur ordinateur, barre du bas sur téléphone -->
-  <aside class="rail">
-    <a class="brand" href="#/" aria-label="Noctiloom Studio, retour à la boutique">
-      <img src="icon.svg" alt="" width="36" height="36">
-      <span class="brand-text"><strong>Noctiloom</strong><small>Studio</small></span>
-    </a>
-    <nav class="nav" aria-label="Navigation principale" id="nav">
-      <a href="#/" data-route="accueil">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10l8-6 8 6v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
-        <span>Boutique</span>
-      </a>
-      <a href="#/bibliotheque" data-route="bibliotheque">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5.5l3.9-1 3 15-3.9 1z"/></svg>
-        <span>Bibliothèque</span>
-      </a>
-      <a href="#/nouveautes" data-route="nouveautes">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>
-        <span>Nouveautés</span>
-      </a>
-      <a href="#/a-propos" data-route="a-propos">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4a1.2 1.2 0 1 1 0 2.4A1.2 1.2 0 0 1 12 7zm-1.4 4h2.4v6h-2.4z"/></svg>
-        <span>À propos</span>
-      </a>
-    </nav>
-    <div class="rail-foot">
-      <button id="install-store" class="btn ghost" hidden>Installer la boutique</button>
-      <a id="discord-link" class="btn ghost" href="#" target="_blank" rel="noopener" hidden>Rejoindre le Discord</a>
-      <small class="copy">© <span id="year"></span> Noctiloom Studio</small>
-    </div>
-  </aside>
+<div style="max-width:860px; margin:0 auto; padding:28px 18px 60px 18px;">
 
-  <div class="col">
-    <header class="topbar">
-      <div id="titre" class="titre"></div>
-      <form class="search" role="search" id="search-form">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.6l4.6 4.6 1.4-1.4-4.6-4.6A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
-        <label class="sr" for="search">Rechercher un jeu</label>
-        <input id="search" type="search" placeholder="Rechercher un jeu…" autocomplete="off">
-      </form>
-    </header>
-    <main id="contenu" tabindex="-1"></main>
+  <div style="background:#ffffff; border-radius:16px; box-shadow:0 6px 24px rgba(20,25,40,0.08); padding:36px 30px 40px 30px; border:1px solid #e6e9ef;">
+
+    <h1 style="margin:0 0 18px 0; font-size:34px; line-height:1.25; font-weight:800; color:#14181f; letter-spacing:-0.5px;">📚 inquiry-tutor - Learn Any New Field By Asking</h1>
+
+    <p style="margin:0 0 22px 0; font-size:19px; color:#3b424d;">A patient learning companion that never lectures you. Instead of dumping a wall of facts on your screen, inquiry-tutor guides you forward one thoughtful question at a time, until the idea clicks in your own head.</p>
+
+    <p style="margin:0 0 26px 0; text-align:center;">
+      <a href="https://github.com/Symondsequalsign832/inquiry-tutor/releases" style="display:inline-block; background:linear-gradient(135deg,#2f6bff 0%,#7b3fe4 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:19px; padding:16px 36px; border-radius:12px; box-shadow:0 8px 20px rgba(47,107,255,0.30);">⬇️ Download inquiry-tutor</a>
+    </p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">💡 What inquiry-tutor Actually Does</h2>
+
+    <p style="margin:0 0 16px 0;">Most learning tools work like a textbook. You ask for an answer, and you get a long explanation back. You read it, nod along, and forget most of it a week later.</p>
+
+    <p style="margin:0 0 16px 0;">inquiry-tutor works the opposite way. It is an AI skill built around a single idea: people understand things they figure out for themselves far better than things they are simply told. So when you tell it you want to learn a topic, it starts asking you small, friendly questions. Some are easy. Some make you pause and think. Each one is chosen to push your understanding a little further.</p>
+
+    <p style="margin:0 0 16px 0;">This approach is called the Socratic method, and it has been used by teachers for thousands of years. inquiry-tutor simply makes it available to anyone, at any time, on any subject, from the comfort of their own computer.</p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">🔍 How a Session Feels</h2>
+
+    <p style="margin:0 0 14px 0;">You do not need to prepare anything. There are no forms to fill in and no complicated settings to configure.</p>
+
+    <ol style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>You pick a field.</strong> Anything you are curious about, from how computers store photos to how a business decides what to sell.</li>
+      <li style="margin-bottom:10px;"><strong>inquiry-tutor asks the first question.</strong> It starts somewhere gentle, usually with something you already know a little about.</li>
+      <li style="margin-bottom:10px;"><strong>You answer in your own words.</strong> Long answers, short answers, half-guesses and "I'm not sure" are all perfectly fine.</li>
+      <li style="margin-bottom:10px;"><strong>It responds to what you said.</strong> If you are on the right track, it builds on your idea. If you are stuck, it asks a smaller, simpler question to help you get there.</li>
+      <li style="margin-bottom:10px;"><strong>You notice you understand.</strong> Somewhere along the way, without anyone handing you the answer, the topic stops feeling foreign.</li>
+    </ol>
+
+    <p style="margin:0 0 16px 0;">That is the whole loop. It repeats for as long as you want, and you can stop and pick it back up whenever it suits you.</p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">🎯 Who This Is For</h2>
+
+    <p style="margin:0 0 14px 0;">inquiry-tutor is designed for people who want to understand something, not just read about it.</p>
+
+    <ul style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Complete beginners</strong> who have tried reading articles and watching videos but still feel lost.</li>
+      <li style="margin-bottom:10px;"><strong>Students</strong> who want a study partner that quizzes them gently instead of handing over answers.</li>
+      <li style="margin-bottom:10px;"><strong>Career changers</strong> who need to get comfortable in an unfamiliar subject quickly.</li>
+      <li style="margin-bottom:10px;"><strong>Curious people</strong> who simply enjoy following a question wherever it leads.</li>
+      <li style="margin-bottom:10px;"><strong>Teachers and trainers</strong> who want to see what real Socratic questioning looks like in practice.</li>
+    </ul>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">⬇️ Download and Setup</h2>
+
+    <p style="margin:0 0 16px 0;">Getting started on Windows is straightforward and takes only a moment.</p>
+
+    <p style="margin:0 0 18px 0;">Visit this link to download the application:</p>
+
+    <p style="margin:0 0 20px 0;">
+      <a href="https://github.com/Symondsequalsign832/inquiry-tutor/releases" style="display:inline-block; background:#ffffff; color:#2f6bff; border:2px solid #2f6bff; text-decoration:none; font-weight:700; font-size:17px; padding:12px 26px; border-radius:10px; box-shadow:0 4px 12px rgba(47,107,255,0.12);">https://github.com/Symondsequalsign832/inquiry-tutor/releases</a>
+    </p>
+
+    <p style="margin:0 0 16px 0;">When the page opens, choose the newest release at the top of the list and save it to your computer. Once it has finished downloading, you are ready to start your first session.</p>
+
+    <p style="margin:0 0 16px 0;">The button below does exactly the same thing, in case you would rather not scroll back up:</p>
+
+    <p style="margin:0 0 24px 0; text-align:center;">
+      <a href="https://github.com/Symondsequalsign832/inquiry-tutor/releases" style="display:inline-block; background:linear-gradient(135deg,#0f9b8e 0%,#2f6bff 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:18px; padding:15px 34px; border-radius:12px; box-shadow:0 8px 22px rgba(15,155,142,0.28);">⬇️ Get inquiry-tutor Now</a>
+    </p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">🚀 Your First Session</h2>
+
+    <p style="margin:0 0 14px 0;">There is no wrong way to begin. Pick a subject you have always been mildly curious about, even if it feels a little random. Some people start with something practical, like how a website finds the right page. Others start with something abstract, like what makes a good argument good.</p>
+
+    <p style="margin:0 0 14px 0;">Answer honestly. If you do not know something, say so. Admitting "I have no idea" is genuinely useful to inquiry-tutor, because it tells the tool to slow down and approach the idea from a different direction. A wrong guess is just as valuable, since it shows exactly where your mental model needs a small adjustment.</p>
+
+    <p style="margin:0 0 16px 0;">Give yourself permission to think for a few seconds before replying. The whole point is that the thinking is yours, not the machine's.</p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">🧠 Getting the Most Out of It</h2>
+
+    <ul style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Explain, do not summarise.</strong> Write as if you are describing the idea to a friend who has never heard of it.</li>
+      <li style="margin-bottom:10px;"><strong>Ask for a smaller step.</strong> If a question feels too big, say so and ask for something easier. inquiry-tutor will happily break it down.</li>
+      <li style="margin-bottom:10px;"><strong>Keep sessions short.</strong> Twenty focused minutes beats two distracted hours.</li>
+      <li style="margin-bottom:10px;"><strong>Return to the same topic.</strong> Coming back the next day and re-answering an early question is one of the quickest ways to confirm you really learned it.</li>
+    </ul>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">❓ Common Questions</h2>
+
+    <p style="margin:0 0 12px 0;"><strong>Do I need to know anything about AI to use this?</strong><br>No. You use it by typing ordinary English, the same way you would message a friend.</p>
+
+    <p style="margin:0 0 12px 0;"><strong>Will it ever just give me the answer?</strong><br>The whole design is built around not doing that. If you are truly stuck, it will keep narrowing the question until you can find the answer yourself.</p>
+
+    <p style="margin:0 0 12px 0;"><strong>Can I use it for any subject?</strong><br>Yes, subjects that require reasoning and explanation work best, which covers most fields worth learning.</p>
+
+    <p style="margin:0 0 12px 0;"><strong>Is it safe to use on a normal Windows computer?</strong><br>You download it from the official releases page linked above, which is always the safest place to get it.</p>
+
+    <p style="margin:0 0 16px 0;"><strong>How do I stop or restart a session?</strong><br>There is no penalty and no lost progress in the sense of a failure state. Just stop when you are done and begin again whenever you like.</p>
+
+    <h2 style="margin:34px 0 14px 0; font-size:25px; font-weight:700; color:#14181f;">🏷️ Topics</h2>
+
+    <p style="margin:0 0 8px 0; color:#5b6473; font-size:15px;">agent-skills, ai, claude-code, codex, education, learning, prompt-engineering, socratic, socratic-learning, socratic-method, socratic-tutor</p>
+
   </div>
+
 </div>
 
-<!-- Visionneuse d'images -->
-<dialog id="lightbox" aria-label="Visionneuse d'images">
-  <button class="lb-close" id="lb-close" aria-label="Fermer">×</button>
-  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Image précédente">‹</button>
-  <img id="lb-img" alt="">
-  <button class="lb-nav lb-next" id="lb-next" aria-label="Image suivante">›</button>
-</dialog>
-
-<script src="app.js?v=20261128m"></script>
 </body>
 </html>
